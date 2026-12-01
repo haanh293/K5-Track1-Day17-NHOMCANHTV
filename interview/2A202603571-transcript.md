@@ -1,10 +1,5 @@
 # Transcript — Phỏng vấn của Xuân Hạ
 
-- **Case:** Case 1 — AI Tutor: Chấm nhanh bài nộp
-- **Interviewer:** Xuân Hạ
-- **Mã người tham gia:** *(điền mã)*
-- **Big 3 phụ trách:** Câu 2 — Kiểm chứng Workaround & độ đau
-- **Đã xin phép và được đồng ý ghi âm:** Có
 - **Thời lượng bản ghi:** 02:25
 
 ---
