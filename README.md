@@ -72,10 +72,10 @@
 ### Story opener
 > *"Kể mình nghe về lần gần nhất bạn làm và nộp một bài tập mà bạn không chắc mình làm đúng yêu cầu — từ lúc bạn nhận đề cho tới khi bấm nộp ? "*
 
-### Big 3 Questions
-1. *"Trong lần làm bài đó, đúng ở bước nào thì bạn bắt đầu thấy không chắc về yêu cầu — và cụ thể phần nào khiến bạn phân vân nhất?"*
-2. *"Khi thấy không chắc như vậy, trước lúc bấm nộp bạn đã thực sự làm những cách nào để kiểm tra lại bài, và việc đó mất của bạn khoảng bao lâu?"*
-3. *"Sau khi nộp bài đó thì kết quả hoặc nhận xét bạn nhận về ra sao? Và nhìn lại đúng lúc bạn chuẩn bị bấm nộp, khi ấy còn bao lâu nữa tới deadline?"*
+### Big 3 Questions *(Phân công mỗi thành viên phụ trách 1 câu)*
+1. **Nguyễn Hà Anh (`2A202603605`):** *"Trong lần làm bài đó, đúng ở bước nào thì bạn bắt đầu thấy không chắc về yêu cầu — và cụ thể phần nào khiến bạn phân vân nhất?"*
+2. **Lê Xuân Hạ (`2A202603571`):** *"Khi thấy không chắc như vậy, trước lúc bấm nộp bạn đã thực sự làm những cách nào để kiểm tra lại bài, và việc đó mất của bạn khoảng bao lâu?"*
+3. **Phan Văn Cường (`2A202603669`):** *"Sau khi nộp bài đó thì kết quả hoặc nhận xét bạn nhận về ra sao? Và nhìn lại đúng lúc bạn chuẩn bị bấm nộp, khi ấy còn bao lâu nữa tới deadline?"*
 
 ---
 
@@ -86,38 +86,54 @@
 
 | Thành viên | Người dùng đã nói hoặc làm gì? *(nguyên văn / fact đã xảy ra)* | Nhóm hiểu điều đó nghĩa là gì? *(suy đoán của nhóm)* | Với giả thuyết của nhóm *(ủng hộ / bác bỏ / chưa rõ)* |
 | :--- | :--- | :--- | :--- |
-|  |  |  | *(Ủng hộ / Bác bỏ / Chưa rõ)* |
-|  |  |  | *(Ủng hộ / Bác bỏ / Chưa rõ)* |
-|  |  |  | *(Ủng hộ / Bác bỏ / Chưa rõ)* |
+| **Nguyễn Hà Anh** (`2A202603605`)<br>*Phụ trách Câu 1 · Phỏng vấn `2A202603927`* | • *"Mình bắt đầu thấy không chắc đúng ở các bước đóng gói bài để nộp, cụ thể là lúc mình quay lại đối chiếu bài của mình vừa làm với phần yêu cầu đầu ra của đề."*<br>• *"Có hai điều khiến mình phân vân: thứ nhất đó chính là định dạng nộp bài — ... không rõ yêu cầu nên tách thành nhiều file riêng hay gộp vào README, và đặt tên file nhánh như vậy đã đúng hay chưa. Thứ hai đó chính là độ sâu của nội dung — ... đề yêu cầu giải thích nhưng không có ví dụ mẫu hay tiêu chí chấm cụ thể, cho nên là mình không biết viết như thế nào cho đủ ý và mình có lo đó sẽ bị đánh giá là sơ sài."* | Thời điểm phân vân rơi vào lúc đóng gói/đối chiếu trước khi nộp *(gần bối cảnh Pain A)*, nhưng nguyên nhân gốc người dùng nêu lại là **thiếu ví dụ mẫu, thiếu tiêu chí chấm cụ thể và chưa rõ quy cách nộp file** *(nghiêng mạnh về giả thuyết cạnh tranh Pain B — chất lượng đề/rubric đầu vào)*. | **Chưa rõ** *(ủng hộ bối cảnh sắp nộp của Pain A, nhưng nguyên nhân lại ủng hộ giả thuyết cạnh tranh Pain B)* |
+| **Lê Xuân Hạ** (`2A202603571`)<br>*Phụ trách Câu 2 · Phỏng vấn `2A202603378`* | • Trước khi nộp bài lab (cách 1 ngày), user làm lần lượt 3 việc: đọc lại đề tự đối chiếu (~5 phút) → tìm kiếm & lướt tin nhắn trên Discord lớp (~10 phút) → hỏi bạn trong nhóm, so cấu trúc bài lab trước và chỉnh sửa (~10 phút).<br>• *"Sau đó mình vẫn chưa yên tâm hẳn nên mình nhắn hỏi một bạn trong nhóm, so lại với cấu trúc bài lab trước để xem mọi người đang làm theo hướng nào."*<br>• *"Tổng cộng riêng khâu kiểm tra và chỉnh sửa trước khi nộp thì mình mất khoảng 25 phút."* | Nỗi phân vân trước khi nộp đủ đáng kể để tạo ra một **workaround leo thang nhiều bước (~25 phút)** và thực sự có hành vi chỉnh sửa bài trước khi nộp. Đáng chú ý, điểm tham chiếu cuối cùng để yên tâm không phải rubric, TA hay AI mà là **hướng làm của bạn bè và bài lab cũ** (cho thấy đề chưa đủ rõ để tự kiểm chứng). | **Ủng hộ một phần Pain A** *(workaround >15 phút, có sửa bài)* **nhưng chưa tách khỏi Pain B** *(phải dò hướng làm của người khác vì đọc kỹ đề vẫn chưa yên tâm)* |
+| **Phan Văn Cường** (`2A202603669`)<br>*Phụ trách Câu 3 · Phỏng vấn `2A202603415`* | • *"Lúc mình bấm nộp xong là khoảng tầm 11 rưỡi, tức là chỉ còn tầm khoảng 30 phút nữa là tới deadline. Thật ra lúc đó là vẫn chưa hoàn thành 100% đâu, chỉ là sát giờ nên phải nộp chốt thôi."*<br>• *"Còn lúc mà mình nộp xong ấy, thì bài lại không có feedback. Thế là mình lại phải rất là thấp thỏm khi mà nghĩ là làm xong rồi mà bấm nộp rồi, không biết mình có làm lệch đề hay là sót một tiêu chí nhỏ nào không."* | Cảm giác bất an (*"thấp thỏm"*) do không có phản hồi xem bài có lệch đề hay sót tiêu chí nhỏ nào không là có thật. Tuy nhiên, việc bấm nộp khi **chưa hoàn thành 100%** và chỉ còn ~30 phút tới deadline cảnh báo rủi ro gãy chuỗi hành vi: nếu phản hồi chỉ đến đúng lúc bấm nộp, người học có thể không đủ thời gian để sửa và nộp lại. | **Chưa rõ / Cảnh báo rủi ro với Pain A** *(ủng hộ nỗi lo thiếu phản hồi, nhưng làm yếu điều kiện "còn thời gian để sửa và nộp lại")* |
 
+### Insight Summary của nhóm
+
+1. **Insight 1 — Phân vân xuất hiện lúc đóng gói nộp bài, nhưng nguyên nhân bám chặt vào độ rõ của đề/rubric và bài mẫu:** Người học bị kẹt ở khâu đối chiếu bài làm với yêu cầu đầu ra (định dạng nộp file và độ sâu nội dung) vì thiếu tiêu chí chấm cụ thể và ví dụ mẫu, dẫn đến phải dò theo hướng làm của người khác thay vì tự tin đối chiếu với đề.
+   - *Bằng chứng nguyên văn:* *"Đề yêu cầu giải thích nhưng không có ví dụ mẫu hay tiêu chí chấm cụ thể, cho nên là mình không biết viết như thế nào cho đủ ý và mình có lo đó sẽ bị đánh giá là sơ sài."* (`2A202603927`) · *"Sau đó mình vẫn chưa yên tâm hẳn nên mình nhắn hỏi một bạn trong nhóm, so lại với cấu trúc bài lab trước để xem mọi người đang làm theo hướng nào."* (`2A202603378`).
+2. **Insight 2 — Workaround tự kiểm tra trước khi nộp tốn công sức rõ rệt và dựa vào bạn bè/Discord thay vì hỏi TA hay dùng AI:** Trước khi chốt nộp, người học chủ động dành nhiều bước đối chiếu thủ công và chỉnh sửa thêm khoảng 25 phút, nhưng không nhắc tới việc hỏi TA hay dán bài vào ChatGPT.
+   - *Bằng chứng nguyên văn:* *"Tổng cộng riêng khâu kiểm tra và chỉnh sửa trước khi nộp thì mình mất khoảng 25 phút."* (`2A202603378`).
+3. **Insight 3 — Thiếu phản hồi sau khi nộp gây tâm lý "thấp thỏm", nhưng nộp sát giờ khi chưa xong 100% là rủi ro lớn cho hành vi "sửa và nộp lại":** Nhu cầu biết bài có lệch đề/sót tiêu chí hay không là có thật, song nếu người học chỉ bấm nộp khi gần hết giờ và bài chưa hoàn thiện, phản hồi ở đúng thời điểm bấm nộp có thể đã quá muộn để họ sửa.
+   - *Bằng chứng nguyên văn:* *"Lúc mình bấm nộp xong là khoảng tầm 11 rưỡi, tức là chỉ còn tầm khoảng 30 phút nữa là tới deadline. Thật ra lúc đó là vẫn chưa hoàn thành 100% đâu, chỉ là sát giờ nên phải nộp chốt thôi."* · *"Còn lúc mà mình nộp xong ấy, thì bài lại không có feedback. Thế là mình lại phải rất là thấp thỏm..."* (`2A202603415`).
+
+- **Đối chiếu giả thuyết của nhóm:** **Chưa đủ bằng chứng** — **Lý do:** Dữ liệu từ 3 cuộc phỏng vấn cho thấy tín hiệu đan xen giữa **Pain A** *(phân vân lúc đóng gói nộp bài, workaround ~25 phút, tâm lý thấp thỏm khi không có feedback)* và **Pain B** *(thiếu tiêu chí chấm cụ thể, thiếu ví dụ mẫu, phải dò hướng làm của bạn)*, đồng thời làm lộ rủi ro nộp sát deadline khi chưa xong 100%; bên cạnh đó, do nhóm phân công mỗi thành viên khai thác 1 câu trong Big 3 trên 1 người tham gia riêng nên hiện mới ghi nhận tín hiệu rời ở từng mắt xích, chưa kiểm chứng trọn vẹn cả chuỗi *thời điểm phân vân → workaround → hậu quả điểm số thật* trên cùng một người dùng.
+- **Ẩn số còn lại *(cần hỏi thêm ở fieldwork và thử nghiệm ở ngày 18–19)*:**
+  - **Hậu quả thực tế sau khi chấm:** Chưa có bằng chứng về việc người học thực sự bị trừ điểm hoặc bị TA nhận xét lệch tiêu chí *(mới ghi nhận nỗi lo "sợ sơ sài" và "thấp thỏm")*.
+  - **Tách dứt điểm Pain A vs. Pain B:** Nếu đề bài đã có rubric rõ ràng + ví dụ mẫu đạt/chưa đạt ngay từ đầu *(giải pháp không AI)*, nhu cầu rà soát lại lúc bấm nộp còn lớn không?
+  - **Hành vi sửa bài khi sát hạn:** Khi chỉ còn ≤30 phút trước deadline, người học có thực sự chịu đọc phản hồi và sửa rồi nộp lại hay vẫn bấm giữ bản cũ cho kịp giờ?
+  - **Hành vi dùng AI/TA hiện tại:** Vì sao ở vòng phỏng vấn này chưa ai nhắc đến việc nhờ ChatGPT hay hỏi TA trước khi nộp?
 
 ---
 
 ## 5. Reflection
 
-### [Họ tên Thành viên 1] — [Mã học viên 1]
-1. **Qua cuộc phỏng vấn, mình nhìn ra điều gì mới về người dùng hoặc về giả thuyết?**
-   - *(Tự viết)*
-2. **Câu hỏi nào đã giúp người dùng kể một tình huống cụ thể? Chỗ nào mình đã dẫn dắt hoặc bỏ lỡ tín hiệu?**
-   - *(Tự viết — trích rõ đoạn/câu hỏi cụ thể từ bản ghi của mình)*
-3. **Nếu phỏng vấn lại, mình sẽ đổi gì: hỏi ai, hỏi gì?**
-   - *(Tự viết)*
 
-### [Họ tên Thành viên 2] — [Mã học viên 2]
+### Nguyễn Hà Anh — `2A202603605`
 1. **Qua cuộc phỏng vấn, mình nhìn ra điều gì mới về người dùng hoặc về giả thuyết?**
-   - *(Tự viết)*
+   - Thái đúng là chỉ bắt đầu phân vân ở bước đóng gói bài để nộp *(gần Pain A)*, nhưng nguyên nhân lại nằm ở quy cách nộp file/`README` chưa rõ và thiếu ví dụ mẫu/tiêu chí chấm *(nghiêng mạnh về Pain B)*; ngoài ra đây mới là *"buổi lab đầu tiên"* nên chưa chắc pain lặp lại như nhau ở các buổi sau.
 2. **Câu hỏi nào đã giúp người dùng kể một tình huống cụ thể? Chỗ nào mình đã dẫn dắt hoặc bỏ lỡ tín hiệu?**
-   - *(Tự viết)*
+   - Đoạn hỏi *"đúng ở bước nào thì bạn bắt đầu thấy không chắc..."* giúp bạn kể rõ bối cảnh buổi lab đầu tiên và 2 điểm phân vân cụ thể. Tuy nhiên mình gộp Story opener với Câu 1, thiếu Recruitment check trong bản ghi, nói nhầm *"phân vân"* thành *"phân tâm"*, và dừng ngay bằng `"Ok…"` nên bỏ lỡ hoàn toàn nhánh follow-up về cách xử lý sau nỗi lo *"bị đánh giá là sơ sài"*.
 3. **Nếu phỏng vấn lại, mình sẽ đổi gì: hỏi ai, hỏi gì?**
-   - *(Tự viết)*
+   - **Hỏi ai:** Học viên từ buổi lab thứ 2–3 trở đi *(đã quen quy cách nộp)* và đã có điểm/nhận xét từ TA. **Hỏi gì:** Tách riêng Recruitment check → Story opener, rồi hỏi nối tiếp cách họ tự xử lý khi phân vân và bài đó có bị trừ điểm đúng chỗ từng lo hay không.
 
-### [Họ tên Thành viên 3] — [Mã học viên 3]
+### Lê Xuân Hạ — `2A202603571`
 1. **Qua cuộc phỏng vấn, mình nhìn ra điều gì mới về người dùng hoặc về giả thuyết?**
-   - *(Tự viết)*
+   - Trường thực sự mất ~25 phút qua 3 bước kiểm tra (đọc lại đề → tìm trên Discord → hỏi bạn, so bài lab cũ) và có sửa bài trước khi nộp *(ủng hộ một phần Pain A)*. Điều bất ngờ là bạn không hề dùng ChatGPT hay hỏi TA mà dựa vào *"mọi người đang làm theo hướng nào"*, cho thấy đọc kỹ đề vẫn chưa đủ yên tâm *(chưa tách khỏi Pain B)*.
 2. **Câu hỏi nào đã giúp người dùng kể một tình huống cụ thể? Chỗ nào mình đã dẫn dắt hoặc bỏ lỡ tín hiệu?**
-   - *(Tự viết)*
+   - Câu Recruitment check và câu hỏi về các việc làm trước khi nộp giúp bạn neo vào bài lab cách 1 ngày và kể rõ 3 bước kèm thời lượng. Tuy nhiên mình gộp Story opener với Câu 2 *(và hỏi gộp "cách nào" với "bao lâu")* khiến bạn bỏ qua mạch từ lúc nhận đề, các mốc 5–10–10 phút mới là ước lượng, và mình kết thúc ngay sau 1 lượt nên bỏ lỡ phần đề gây vướng, chỗ đã sửa và lý do không hỏi TA/AI.
 3. **Nếu phỏng vấn lại, mình sẽ đổi gì: hỏi ai, hỏi gì?**
-   - *(Tự viết)*
+   - **Hỏi ai:** Mở rộng sang học viên tự làm độc lập *(không có nhóm hỏi ngay)* hoặc có từng dùng AI/nhắn TA, và hỏi trọn cả 3 chặng trên cùng một người. **Hỏi gì:** Tách riêng Story opener, rồi đào sâu cụ thể gạch đầu dòng nào gây phân vân, đã sửa phần nào sau khi hỏi bạn và kết quả chấm ra sao.
+
+### Phan Văn Cường — `2A202603669`
+1. **Qua cuộc phỏng vấn, mình nhìn ra điều gì mới về người dùng hoặc về giả thuyết?**
+   - Nỗi lo *"rất là thấp thỏm"* vì nộp xong không có feedback là có thật, nhưng Dương bấm nộp lúc `11:30` *(còn ~30 phút)* khi bài *"vẫn chưa hoàn thành 100%"* vì sát giờ — làm lộ rõ rủi ro gãy chuỗi hành vi của Pain A: nếu phản hồi chỉ đến đúng lúc bấm nộp thì người học có thể không kịp sửa và nộp lại.
+2. **Câu hỏi nào đã giúp người dùng kể một tình huống cụ thể? Chỗ nào mình đã dẫn dắt hoặc bỏ lỡ tín hiệu?**
+   - Câu hỏi mở về kết quả sau khi nộp giúp bạn nêu rõ bối cảnh nộp sát deadline, trạng thái bài chưa xong và tâm lý thấp thỏm. Tuy nhiên mình bỏ qua cả Recruitment check lẫn Story opener, lại đọc lặp vế hỏi deadline dù bạn vừa trả lời ngay trước đó *(khiến bạn thốt lên "Ơ chết rồi…" rồi dừng bản ghi)*, đồng thời bỏ lỡ việc hỏi kết quả TA chấm thật sau đó và lý do bài chưa xong 100%.
+3. **Nếu phỏng vấn lại, mình sẽ đổi gì: hỏi ai, hỏi gì?**
+   - **Hỏi ai:** Học viên đã nhận lại điểm/nhận xét của TA *(gồm cả nhóm nộp sát giờ ≤30 phút và nhóm nộp sớm hơn)* để đối chiếu hành vi sửa bài. **Hỏi gì:** Đi đúng trình tự Recruitment check → Story opener, nghe kỹ câu trả lời trước khi hỏi tiếp, và đào sâu kết quả chấm thực tế của TA cũng như khả năng kịp sửa nếu được góp ý sát hạn.
 
 ---
 
@@ -125,11 +141,12 @@
 
 | Hạng mục | AI đã giúp gì | Ai sử dụng | Điểm AI còn sai / hời hợt & nhóm đã tự sửa thế nào |
 | :--- | :--- | :--- | :--- |
-| **Chặng 1 — Đặt giả thuyết** | Gợi ý cách diễn đạt trung tính (gỡ solution khỏi capability/JTBD), tổng hợp 3 bản nháp cá nhân thành bản thống nhất của nhóm và rà soát tiêu chí Checkpoint 1. |  |  |
-| **Chặng 2 — Conversation Guide** | Chuyển Evidence Map thành khung Big 3, đề xuất câu hỏi theo *The Mom Test* và rà soát câu hỏi dẫn dắt/lộ solution. |  |  |
-| **Chặng 3 — Bóc transcript** | Chuyển file ghi âm phỏng vấn thành bản transcript nháp nguyên văn giữ đúng lời hai bên (không tạo interview data hay suy diễn chi tiết). |  |  |
-| **Chặng 4 — Tổng hợp & nộp bài** | Dựng khung cấu trúc repo chuẩn (`TEAM.md`, `README.md`) theo yêu cầu đề bài; nhóm tự tổng hợp bằng chứng thật và từng thành viên tự viết Reflection. |  |  |
+| **Chặng 1 — Đặt giả thuyết** | Gợi ý cách diễn đạt trung tính (gỡ solution khỏi capability/JTBD), tổng hợp 3 bản nháp cá nhân thành bản thống nhất của nhóm và rà soát tiêu chí Checkpoint 1. | Nguyễn Hà Anh (`2A202603605`), Lê Xuân Hạ (`2A202603571`), Phan Văn Cường (`2A202603669`) | Một số ví dụ bối cảnh và giả định ban đầu AI viết còn chung chung; nhóm đã tự đối chiếu từ 3 bản nháp riêng, loại bỏ cụm từ hơi sát solution trong câu JTBD của bản nháp 3 và bổ sung thêm nhánh rủi ro điểm AI lệch TA, outcome giả và nhánh dự phòng TA.  |
+| **Chặng 2 — Conversation Guide** | Chuyển Evidence Map thành khung Big 3, đề xuất câu hỏi theo *The Mom Test* và rà soát câu hỏi dẫn dắt/lộ solution. | Nguyễn Hà Anh (`2A202603605`), Lê Xuân Hạ (`2A202603571`), Phan Văn Cường (`2A202603669`) | Một số câu hỏi ban đầu hơi dài và gộp 2 ý trong cùng 1 câu (ví dụ Câu 2 gộp "cách nào" và "bao lâu", Câu 3 gộp "kết quả" và "còn bao lâu tới deadline"); khi thực hành nhóm tự rút gọn lời thoại cho tự nhiên hơn *(và ghi nhận hạn chế hỏi gộp này để tự sửa cho vòng sau)*. |
+| **Chặng 3 — Bóc transcript & cấu trúc notes** | Bóc transcript nguyên văn từ file ghi âm và sắp xếp facts có sẵn trong transcript vào khung bảng Interview Record (không tạo dữ liệu giả, không bịa quote, không suy diễn chi tiết ngoài bản ghi). | Nguyễn Hà Anh (`2A202603605`), Lê Xuân Hạ (`2A202603571`), Phan Văn Cường (`2A202603669`) | AI chỉ bóc được đúng những gì xuất hiện trong bản ghi và đôi chỗ cần kiểm tra lại cách ngắt câu/từ nói ngập ngừng; các thành viên tự nghe lại bản ghi để đối chiếu nguyên văn, điền mã người tham gia và tự phân biệt phần diễn giải "tín hiệu so với giả thuyết" với facts. |
+| **Chặng 4 — Tổng hợp & nộp bài** | Dựng khung repo chuẩn (`TEAM.md`, `README.md`), hỗ trợ tổng hợp bảng Insight Summary từ 3 bản notes & transcript thật của nhóm và kiểm tra theo 4 Gate đánh giá. | Nguyễn Hà Anh (`2A202603605`) | Nhóm tự đối chiếu lại toàn bộ exact quote trong bảng Insight với transcript gốc, tự kiểm tra nhận định "Chưa đủ bằng chứng" và từng thành viên tự nghe lại bản ghi để viết phần Reflection ở Mục 5. |
 
 ---
+
 
 
